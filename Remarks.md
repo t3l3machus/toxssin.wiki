@@ -1,4 +1,3 @@
-## Remarks
 At the moment, the tool comes with a small number of optional parameters set by default to values that promote a smooth and reliable execution flow. The verbosity can also be altered while the tool is running (via command prompt). I won't repeat here the information that you can get from the help message of the tool (-h). I have though a few noteworthy remarks about the tool's usage:
 
 ### About the `-g, --grab-poisoned` parameter
