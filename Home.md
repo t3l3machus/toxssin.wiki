@@ -13,3 +13,5 @@ You can use the command to run custom JavaScript code from a file against a sess
   
 After running a custom script you will receive a report with the output (if any) and if there were errors (along with error messages). Here's an example output with a custom script that runs successfully and returns 'Scare transformation completed' and a second one that includes an intentional syntax error:  
 ![exec_example_png](https://raw.github.com/t3l3machus/toxssin/master/Screenshots/exec.png)
+  
+You can find a few example scripts to execute against sessions in the `custom_scripts` dir of the project.
